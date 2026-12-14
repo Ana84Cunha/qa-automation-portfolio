@@ -1,0 +1,16 @@
+
+# Generated BDD tests
+.features-gen/
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment variables
+.env
+.env.*
+!.env.example

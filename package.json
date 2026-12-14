@@ -1,0 +1,36 @@
+{
+  "name": "qa-automation-playwright-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UI and API test automation using Playwright, TypeScript and Gherkin.",
+  "author": "Ana Cunha",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "keywords": [
+    "qa-automation",
+    "playwright",
+    "typescript",
+    "gherkin",
+    "api-testing",
+    "e2e-testing"
+  ],
+  "scripts": {
+    "bddgen": "bddgen",
+    "test": "bddgen && playwright test --grep-invert @known-issue",
+    "test:headed": "bddgen && playwright test --headed --grep-invert @known-issue",
+    "test:ui": "bddgen && playwright test --ui --grep-invert @known-issue",
+    "test:known-issues": "bddgen && playwright test --grep @known-issue",
+    "test:report": "playwright show-report",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "playwright-bdd": "^9.2.1",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
